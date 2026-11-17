@@ -3,6 +3,7 @@
 PREFIX  = $(HOME)/.local
 INSTALL = install
 
+OS ?= $(shell uname -s)
 ifeq ($(OS),Darwin)
 	CONTAINER = container
 else
